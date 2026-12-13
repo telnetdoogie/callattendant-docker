@@ -30,7 +30,7 @@ jobs:
           echo "Outputs Skipped: ${{ steps.changelog.outputs.skipped }}"
 
       - name: Auto-Create Production Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3 # auto create a tag and release
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3 # auto create a tag and release
         if: github.ref == 'refs/heads/main' && steps.changelog.outputs.skipped == 'false'
         with:
           token: ${{ secrets.GH_TOKEN }}
